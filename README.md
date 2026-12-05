@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm YingCe Sun (Jungle430) 👋</h1>
 
 <p align="center">
-  <strong>Full-stack Engineer · AI Infrastructure · Open-source Contributor</strong>
+  <strong>AI Infrastructure · Full-stack Engineer · Open-source Contributor</strong>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=800&amp;repeat=false&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Focused+on+Multimodal+Inference+%26+RL+Operator+Optimization" alt="Focused on multimodal inference and RL operator optimization" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=800&amp;repeat=false&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Focused+on+RL+Operator+Optimization" alt="Focused on RL operator optimization" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## About me
 
-- ⚡ Focused on developing and optimizing the **[vLLM-Omni](https://github.com/vllm-project/vllm-omni)** engine and high-performance GPU operators in **[RL-Kernel](https://github.com/RL-Align/RL-Kernel)**
+- ⚡ Focused on high-performance GPU operators in **[RL-Kernel](https://github.com/RL-Align/RL-Kernel)**
 
 ## Technologies & tools
 
