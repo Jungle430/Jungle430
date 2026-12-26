@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=800&amp;repeat=false&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Focused+on+RL+Operator+Optimization" alt="Focused on RL operator optimization" />
+  <img src="./assets/focus.svg" alt="Focused on RL Operator Optimization" />
 </p>
 
 <p align="center">

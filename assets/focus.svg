@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="50" viewBox="0 0 460 50">
+  <title>Focused on RL Operator Optimization</title>
+  <style>
+    :root { --ink: #316fb5; --shine: #85c1ff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #68abff; --shine: #eef8ff; }
+    }
+    text { fill: var(--ink); }
+    @media (prefers-reduced-motion: no-preference) {
+      text { fill: url(#sweep); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-160" x2="0">
+      <stop stop-color="var(--ink)" />
+      <stop offset=".5" stop-color="var(--shine)" />
+      <stop offset="1" stop-color="var(--ink)" />
+      <animateTransform attributeName="gradientTransform" type="translate"
+                        from="0 0" to="620 0" begin="0.2s" dur="2.6s" fill="freeze" />
+    </linearGradient>
+  </defs>
+  <text x="230" y="32" text-anchor="middle" font-size="20" font-weight="600"
+        font-family="'Fira Code', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">Focused on RL Operator Optimization</text>
+</svg>
