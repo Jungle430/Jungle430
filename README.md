@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/focus-loop.svg" alt="Focused on RL Operator Optimization" />
+  <img src="./assets/focus-shimmer.svg" alt="Focused on RL Operator Optimization" />
 </p>
 
 <p align="center">
