@@ -11,12 +11,14 @@
     }
   </style>
   <defs>
-    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-230" x2="230" spreadMethod="repeat">
-      <stop offset=".3" stop-color="var(--ink)" />
+    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-184" x2="0">
+      <stop offset="0" stop-color="var(--ink)" />
       <stop offset=".5" stop-color="var(--shine)" />
-      <stop offset=".7" stop-color="var(--ink)" />
+      <stop offset="1" stop-color="var(--ink)" />
+      <!-- Sweep for 1.8s, then hold the highlight outside the text for 1.2s. -->
       <animateTransform attributeName="gradientTransform" type="translate"
-                        from="0 0" to="460 0" dur="3s" repeatCount="indefinite" />
+                        values="0 0;644 0;644 0" keyTimes="0;0.6;1"
+                        dur="3s" repeatCount="indefinite" />
     </linearGradient>
   </defs>
   <text x="230" y="32" text-anchor="middle" font-size="20" font-weight="600"
