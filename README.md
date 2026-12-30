@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm YingCe Sun (Jungle430) 👋</h1>
 
 <p align="center">
-  <strong>AI Infrastructure · Full-stack Engineer · Open-source Contributor</strong>
+  <strong>AI Infrastructure · RL-Kernel Maintainer · Full-stack Engineer · Open-source Contributor</strong>
 </p>
 
 <p align="center">
